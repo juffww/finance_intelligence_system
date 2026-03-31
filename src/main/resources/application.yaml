@@ -1,3 +1,19 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
 spring:
   application:
     name: finance_intelligence
+  datasource:
+    url: jdbc:postgresql://localhost:5432/financedb
+    username: financeuser
+    password: finance
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+

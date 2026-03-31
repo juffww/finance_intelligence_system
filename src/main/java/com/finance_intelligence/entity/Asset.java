@@ -55,5 +55,5 @@ public class Asset {
     private StockProfile stockProfile;
 
     @OneToOne(mappedBy = "asset", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
-    private Stocksnaphot stockSnaphot;
+    private StockSnapshot stockSnapshot;
 }

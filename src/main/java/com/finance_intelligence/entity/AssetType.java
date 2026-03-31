@@ -13,7 +13,7 @@ import java.util.UUID;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "asset_type")
+@Table(name = "asset_types")
 public class AssetType {
 
     @Id

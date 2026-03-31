@@ -24,6 +24,7 @@ public class UserSettings {
     @JoinColumn(name = "user_id")
     private User user;
 
+    @Enumerated(EnumType.STRING)
     @Column(name = "theme", nullable = false, length = 20)
     private Theme theme;
 

@@ -27,16 +27,17 @@ public class User {
     @Column(name = "full_name", nullable = false, length = 255)
     private String fullName;
 
-    @Column(name = "phone_name", nullable = false, length = 10)
+    @Column(name = "phone_number", nullable = false, length = 10)
     private String phoneNumber;
 
     @Column(name = "password", nullable = false)
     private String password;
 
+    @Enumerated(EnumType.STRING)
     @Column(name = "subscription_tier", nullable = false, length = 20)
-    private String subscriptionTier;
+    private SubscriptionTier subscriptionTier = SubscriptionTier.free;
 
-    @Column(name = "is_active", nullable = false)
+    @Column(name = "is_active")
     private boolean isActive;
 
     @CreationTimestamp
@@ -52,7 +53,7 @@ public class User {
     *
     * */
 
-    public enum subscriptionTier {
+    public enum SubscriptionTier {
         free, premium
     }
 
